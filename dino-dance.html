@@ -1,0 +1,104 @@
+<!doctype html>
+<!--dz-online © 2026 DinoZombi. Tutti i diritti riservati.-->
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dino Dance</title>
+<meta name="claude:search" content="Gioco di ballo in pixel art con i Dino: quattro palline colorate da premere a tempo di musica, combo, cinque brani classici (Per Elisa, Marcia turca, Can-can, L’antro del re della montagna, L’inverno), cinque difficoltà, sfida con gli amici fino a 15 e classifica.">
+<meta name="robots" content="noindex"><meta name="description" content="Premi le palline colorate a tempo di musica e fai la combo più lunga: i Dino ballano la musica classica.">
+<meta name="author" content="DinoZombi"><meta name="theme-color" content="#2a1b3d">
+<link rel="icon" href="favicon.png" type="image/png"><link rel="stylesheet" href="dino-dance.css"></head>
+<body>
+<main>
+<canvas id="world"></canvas>
+<div id="hud" hidden>
+<div id="info"><div><small>Punti</small><b id="points">0</b></div><div id="posBox"><small>Posto</small><b id="place"></b></div></div>
+<div id="line" aria-hidden="true"><i></i></div>
+<ol id="rivals"></ol>
+<div id="big" aria-live="assertive"></div>
+</div>
+<div id="floor" hidden>
+<canvas id="lane" aria-hidden="true"></canvas>
+<div id="vote" aria-hidden="true"><b></b><span></span></div>
+<div id="pads">
+<button type="button" class="pad" aria-label="Verde"></button><button type="button" class="pad" aria-label="Rosso"></button><button type="button" class="pad" aria-label="Giallo"></button><button type="button" class="pad" aria-label="Blu"></button>
+</div>
+</div>
+<div id="corner">
+<button id="tune" type="button" aria-label="Musica nelle pagine"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 3h10v11h-5v-4h2V7h-4v9H4v-5h3z" fill="currentColor"/></svg></button>
+<button id="sound" type="button" aria-label="Tutti i suoni"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 7h4l5-4v14l-5-4H2zM13 7h2v6h-2zM16 4h2v12h-2z" fill="currentColor"/></svg></button>
+<button id="quit" type="button" aria-label="Pausa" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3h4v14H5zM11 3h4v14h-4z" fill="currentColor"/></svg></button>
+</div>
+<div id="screen">
+<article id="home">
+<h1><span>Dino</span> Dance</h1>
+<div id="driver"><div class="stageBox"><canvas id="hero" width="80" height="66" aria-hidden="true"></canvas></div>
+<div><label class="field">Come ti chiami?<input id="name" maxlength="16" autocomplete="nickname" placeholder="Il tuo nome" aria-describedby="nameNote"></label><button type="button" id="toLocker">Cambia Dino</button></div></div>
+<p class="error" id="nameError" role="alert" hidden></p>
+<p class="under" id="nameNote">In classifica nome e punti sono pubblici.</p>
+<div id="songs" class="songs" role="group" aria-label="Canzone"></div>
+<p id="songNote"></p>
+<div id="levels" class="levels" role="group" aria-label="Difficoltà"></div>
+<button type="button" class="main" id="go">Balla</button>
+<p class="under" id="best"></p>
+<section id="friends"><h2>Con gli amici</h2><p id="friendsNote"></p>
+<button type="button" class="main" id="goFriends" disabled>Entra nella sala</button><p class="error" id="homeError" role="alert" hidden></p></section>
+<button type="button" id="goRanks">Classifica</button>
+<button type="button" id="goHow">Come si gioca</button>
+<button type="button" class="link" id="goSync">Le palline non vanno a tempo?</button>
+</article>
+<article id="locker" hidden>
+<h2>Scegli il tuo Dino</h2>
+<div class="stageBox"><canvas id="lockerHero" width="80" height="66" aria-hidden="true"></canvas></div>
+<div id="kinds" role="group" aria-label="Dino"></div>
+<div id="paints" role="group" aria-label="Colore"></div>
+<button type="button" class="main" id="lockerDone">Fatto</button>
+</article>
+<article id="pause" hidden>
+<h2>In pausa</h2><button type="button" class="main" id="resume">Riprendi</button><button type="button" id="again">Ricomincia</button><button type="button" class="link" id="stop">Torna all’inizio</button>
+</article>
+<article id="end" hidden>
+<h2 id="endTitle"></h2><p id="endText"></p>
+<div id="stars" role="img"></div>
+<div id="endScore"><div><small>Punti</small><b id="endPoints"></b></div><div><small>Combo più lunga</small><b id="endCombo"></b></div></div>
+<p class="under" id="endBest"></p>
+<ol id="results" class="table"></ol>
+<ul id="stats"></ul>
+<button type="button" id="fix" hidden></button>
+<button type="button" class="main" id="next"></button>
+<button type="button" id="share">Condividi</button>
+<button type="button" class="link" id="toHome">Torna all’inizio</button>
+</article>
+<article id="how" hidden>
+<h2 id="howTitle"></h2>
+<ol id="howRows"></ol>
+<div id="howDots" aria-hidden="true"></div>
+<div class="pair"><button type="button" id="howBack">Indietro</button><button type="button" class="main" id="howNext"></button></div>
+<button type="button" class="link" id="howSkip">Salta la spiegazione</button>
+</article>
+<article id="sync" hidden>
+<h2>Regola il tempo</h2><p>Con alcune cuffie e casse senza fili il suono arriva in ritardo. Ascolta i colpi e premi il pulsante, o la barra spaziatrice, insieme a loro.</p>
+<button type="button" class="main" id="tap">Comincia</button>
+<p id="syncNote" aria-live="polite"></p>
+<button type="button" id="syncDone">Fatto</button><button type="button" class="link" id="syncZero">Rimetti come prima</button>
+</article>
+<article id="lobby" hidden>
+<h2 id="whoFirst"></h2><p id="whoHint"></p>
+<ol id="players" class="table"></ol>
+<div id="hostBox"><div id="roomSongs" class="songs" role="group" aria-label="Canzone"></div><p id="roomNote"></p><div id="roomLevels" class="levels" role="group" aria-label="Difficoltà"></div></div>
+<button type="button" class="main" id="ready"></button>
+<p class="error" id="lobbyError" role="alert" hidden></p><p id="lobbyNote" aria-live="polite"></p>
+<div class="ticket"><div id="qr"></div><div><p>Fai inquadrare il codice a chi manca, o manda il link.</p><button type="button" id="copy">Copia link</button></div></div>
+<button type="button" class="link" id="exit">Esci dalla sala</button>
+</article>
+<article id="ranks" hidden>
+<h2>Classifica</h2>
+<div id="rankSongs" class="songs" role="group" aria-label="Canzone"></div><p id="rankSong"></p>
+<div class="tabs" id="rankBy" role="group" aria-label="Ordina per"></div>
+<div class="tabs three" id="rankFrom" role="group" aria-label="Da dove"></div>
+<p id="ranksNote"></p>
+<ol id="ranking" class="table"></ol>
+<button type="button" class="link" id="ranksHome">Torna all’inizio</button>
+</article>
+</div>
+</main>
+<script src="games-refresh.js" async></script><script src="dino-dance-music.js"></script><script src="sarabanda-qr.js"></script><script src="dino-share.js"></script><script src="dino-dance-net.js"></script><script src="dino-dance-art.js"></script><script src="dino-dance.js"></script>
+</body></html>
