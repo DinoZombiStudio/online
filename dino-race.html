@@ -12,7 +12,7 @@
 <div id="play" hidden>
 <div id="info">
 <div id="where"><b id="place"></b><div id="lap" hidden></div><div id="lives" role="img" hidden></div></div>
-<div id="fuel" role="img" aria-label="Benzina"><img alt=""><i><b id="fuelBar"></b></i><span id="fuelNum"></span></div>
+<div id="fuel" role="img" aria-label="Benzina"><img alt=""><i><b id="fuelBar"></b></i><span id="fuelNum"></span><strong id="gain" hidden></strong></div>
 <div id="route" aria-hidden="true"></div>
 </div>
 <svg id="map" aria-hidden="true" hidden></svg>
@@ -29,31 +29,36 @@
 <div id="corner"><button id="tune" type="button" aria-label="Musica"></button><button id="sound" type="button" aria-label="Tutti i suoni"></button><button id="quit" type="button" aria-label="Esci dalla gara" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16" stroke="currentColor" stroke-width="4"/></svg></button></div>
 <div id="screen">
 <article id="home">
-<h1><span>Dino</span>Race</h1>
-<div class="stage"><img id="hero" alt=""><b id="heroName"></b></div>
-<div class="group" id="kinds" role="group" aria-label="Dino"></div>
-<div class="group" id="cars" role="group" aria-label="Macchina"></div>
-<div class="group" id="paints" role="group" aria-label="Colore"></div>
-<label class="field">Come ti chiami?<input id="name" maxlength="16" autocomplete="nickname" placeholder="Nome o soprannome"></label>
+<h1><span>Dino</span> Race</h1>
+<div id="driver"><div class="stage"><img id="hero" alt=""></div>
+<div><label class="field">Come ti chiami?<input id="name" maxlength="16" autocomplete="nickname" placeholder="Nome o soprannome"></label><button type="button" id="toGarage">Garage</button></div></div>
 <p class="error" id="homeError" role="alert" hidden></p>
 <div id="invited" hidden><button type="button" class="gold" id="joinInvite"></button></div>
-<section class="mode" data-mode="0"><h2>On the Road</h2><p>Dalla giungla al vulcano, tra meteoriti e dinosauri giganti.</p><p class="count"><b id="n0"></b> <span id="r0"></span></p>
+<section class="mode" data-mode="0"><div class="poster"><img alt="" id="poster0"><h2>On the Road</h2><p class="count"><b id="n0"></b> <span id="r0"></span></p></div><p>Dalla giungla al vulcano, tra meteoriti e dinosauri giganti.</p>
 <div class="pair"><button type="button" class="gold" data-join="0">Con gli amici</button><button type="button" data-solo="0">Da solo</button></div>
-<button type="button" class="link" data-how="0">Come si gioca</button></section>
-<section class="mode" data-mode="1"><h2>Circuito</h2><p>Tre giri senza ostacoli: contano solo scia e sorpassi.</p><p class="count"><b id="n1"></b> <span id="r1"></span></p>
+<div class="links"><button type="button" class="link" data-ranks="0">Classifica</button><button type="button" class="link" data-how="0">Come si gioca</button></div></section>
+<section class="mode" data-mode="1"><div class="poster"><img alt="" id="poster1"><h2>Circuito</h2><p class="count"><b id="n1"></b> <span id="r1"></span></p></div><p>Tre giri senza ostacoli: contano solo scia e sorpassi.</p>
 <div class="pair"><button type="button" class="gold" data-join="1">Con gli amici</button><button type="button" data-solo="1">Da solo</button></div>
-<button type="button" class="link" data-how="1">Come si gioca</button></section>
-<section class="mode" data-mode="2"><h2>Chi va più lontano</h2><p>Da solo, su una strada che non finisce mai. Hai due vite: schiva, tieni la benzina e fai più metri che puoi.</p><p class="count" id="best"></p>
+<div class="links"><button type="button" class="link" data-ranks="1">Classifica</button><button type="button" class="link" data-how="1">Come si gioca</button></div></section>
+<section class="mode" data-mode="2"><div class="poster"><img alt="" id="poster2"><h2>Chi va più lontano</h2></div><p>Da solo, due vite, una strada che non finisce mai.</p><p class="count" id="best"></p>
 <button type="button" class="gold" data-solo="2">Corri</button>
-<div class="links"><button type="button" class="link" id="showRanks">Classifica</button><button type="button" class="link" data-how="2">Come si gioca</button></div></section>
+<div class="links"><button type="button" class="link" data-ranks="2">Classifica</button><button type="button" class="link" data-how="2">Come si gioca</button></div></section>
 <button type="button" class="link" id="allModes" hidden>Tutte le modalità</button>
 <p class="note" id="offline" hidden>Da qui puoi correre da solo. Le gare con gli amici funzionano su dinozombi.com.</p>
 </article>
+<article id="garage" hidden>
+<h2>Garage</h2>
+<p id="garageHint" aria-live="polite"></p>
+<div class="stage"><img id="garageHero" alt=""><b id="garageName"></b></div>
+<div class="field"><span>Dino</span><div class="group" id="kinds" role="group" aria-label="Dino"></div></div>
+<div class="field"><span>Macchina</span><div class="group" id="cars" role="group" aria-label="Macchina"></div></div>
+<div class="field"><span>Colore</span><div class="group" id="paints" role="group" aria-label="Colore"></div></div>
+<button type="button" class="gold" id="garageDone">Fatto</button>
+</article>
 <article id="how" hidden>
 <small id="howTrack"></small>
-<img id="howImage" alt="">
 <h2 id="howTitle"></h2>
-<p id="howText"></p>
+<ol id="howRows"></ol>
 <div id="howDots" aria-hidden="true"></div>
 <div class="pair"><button type="button" id="howBack">Indietro</button><button type="button" class="gold" id="howNext"></button></div>
 <button type="button" class="link" id="howSkip">Salta la spiegazione</button>
@@ -73,8 +78,8 @@
 <button type="button" class="link" id="exit">Esci dalla sala</button>
 </article>
 <article id="ranks" hidden>
-<small>Chi va più lontano</small>
 <h2>Classifica</h2>
+<div class="group" id="shelves" role="group" aria-label="Modalità"><button type="button" data-shelf="0">On the Road</button><button type="button" data-shelf="1">Circuito</button><button type="button" data-shelf="2">Più lontano</button></div>
 <p id="ranksNote"></p>
 <ol id="ranking" class="ranking"></ol>
 <button type="button" class="gold" id="ranksRun">Corri</button>
@@ -83,12 +88,14 @@
 <article id="end" hidden>
 <h2 id="endTitle"></h2>
 <div class="stage"><img id="endHero" alt=""><b id="endTime"></b></div>
+<p id="endRecord" aria-live="polite" hidden></p>
 <ol id="results"></ol>
 <p id="endNote" hidden></p>
 <button type="button" class="gold" id="rematch"></button>
+<div class="pair small"><button type="button" id="endRanks">Classifica</button><button type="button" id="endShare" hidden>Condividi</button></div>
 <button type="button" class="link" id="endHome">Torna all’inizio</button>
 </article>
 </div>
 </main>
-<script src="games-refresh.js" async></script><script src="sarabanda-qr.js"></script><script src="dino-race-art.js"></script><script src="dino-race-net.js"></script><script src="dino-race-music.js"></script><script src="dino-race.js"></script>
+<script src="games-refresh.js" async></script><script src="sarabanda-qr.js"></script><script src="dino-race-art.js"></script><script src="dino-race-net.js"></script><script src="dino-race-music.js"></script><script src="dino-share.js"></script><script src="dino-race.js"></script>
 </body></html>
