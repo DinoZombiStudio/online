@@ -1,15 +1,17 @@
 {
- "commit": "38b6c71",
+ "commit": "8367379",
  "files": {
-  "dino-combat-ai.js": "82a6be6aef8a01ca6e5f4f95931a749d2324f97d81a1e50fdcf2053c96257f38",
-  "dino-combat-art.js": "d152e2bc820cfc07d053e62bdd6e6e0724288d31ec485c1113bb1329512a5718",
+  "dino-combat-ai.js": "7be4807a11a9801f186d879c0953422c4705abaf29de89708b1e9547ee0adda6",
+  "dino-combat-art.js": "a27689fc69deaaebdde6098140a2dd792fd33c7e180b8ffcb344c7a9b57e9455",
   "dino-combat-music.js": "fbb9d9c01bb259971b51d0a3d2ece542b3b71ab8af204c0c824643912fa0e010",
-  "dino-combat-rules.js": "fd6df921612635e1a06a74ee00a7dafeb29984f1a1f26e7ba547bdce91c6967a",
-  "dino-combat.css": "cca63450d3b55c0f18e5bc6f2e11ffd6b424291cb5069c1e910256ff860b37ea",
-  "dino-combat.html": "14995fe7cd8749fdab916b6218c5db7dbed385f448398b1227fc259886bb4342",
-  "dino-combat.js": "92b18e912fa72cd5295e3e441c8cc95759e467b4f7ca5d22d76179e6ed28d6c9"
+  "dino-combat-net.js": "80d033396fdad4e5827c683f764c777d8be9c4a66a291188ac8957c1bd11e290",
+  "dino-combat-rules.js": "95a15042a9c468297961371f91c9890475b6561ad8ee08e5ed60ec5dc6778aee",
+  "dino-combat.css": "c4338318b6f8e6fdc2c69556f86f6b2a1b227c1591bc0be91473960c636caf58",
+  "dino-combat.html": "380d48e3820f47782a96cb0b14bcef6726a0c4192a406824651ce0da2896c89e",
+  "dino-combat.js": "087e5a4657ef38e190c0124f5fc8e87fae8b941ba87d2025a8957af221bb3be2"
  },
  "needs": {
+  "dino-combat.php": "e81ada30be261bf2a744fb6b43b3cf53d2321c6d63f59e98ab7e7b6b57306bbd",
   "dino-combat-scores.php": "14acdcf70848f37060f508759ee025e791715ba8e2b8c0baa60514d239e59494"
  }
 }
