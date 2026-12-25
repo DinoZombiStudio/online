@@ -1,14 +1,15 @@
 {
- "commit": "d5a8162",
+ "commit": "112f473",
  "files": {
-  "dino-athletic-art.js": "bfe59b941f8d8a1129cf24f90ef5d5c86276a0e3846124b527b59ad98026febb",
+  "dino-athletic-art.js": "d0a307b7ad284aab1d14a1e2280bc2ed5e8c1f09f9eea21e1c94d524b050e251",
+  "dino-athletic-fondo.js": "876e12de1c16a8c438036094f94d57b98b02c1668e7a8575861f79991edbe76d",
   "dino-athletic-net.js": "02caac18fea1866e50acb7c3d7b98197c5bade9afab07cb693742cde07a1b7d4",
-  "dino-athletic.css": "a3f140cd3c60d6aef309f8b59705ecf4bd59365447d5288ddb8a867d45ebd078",
-  "dino-athletic.html": "4c77d58c45618f3ac673024f41c84755319366e568677ec055d29e631bf7b66a",
-  "dino-athletic.js": "2d0675991baa933935cd5b5c0db8789d03832873a79e6fa95330aad3d00340d8"
+  "dino-athletic.css": "fac53b092271621bdf10a94fccae8d65183aa4f42fb2e5935adb52e827a78a6d",
+  "dino-athletic.html": "e3d56004baeab4d5f95f8227e017c149f0a712e81e173e8a8a34f189daa6705c",
+  "dino-athletic.js": "09ec842d793e3ebbb301c24e4d36f8cc770a6f56bb574970940840591c71b07b"
  },
  "needs": {
   "dino-athletic.php": "4855e5a971fa1a0814de646eeed22fd65a24ead86e0a95baa11f69b30e4fc354",
-  "dino-athletic-scores.php": "bc3237f2065c5e522d9f0be105e39b9627de0b435a83dcf675dfb9e569814c00"
+  "dino-athletic-scores.php": "7ffc809fca4e1fcf67612869fe47d8b418dd689e88ac51bec3ddc58f61a5413f"
  }
 }
