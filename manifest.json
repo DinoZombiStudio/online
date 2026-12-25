@@ -1,0 +1,15 @@
+{
+ "commit": "7867b22",
+ "files": {
+  "gioca.css": "ab2d7d6ec4e0f75b6b46917c3bfbbb4dbee20f37c0ac9586e476247c16cf8e68",
+  "gioca.html": "01dd0a02db5c6f58fabde525abeb2074bdf3a63ec35c723fd7f20aa241bf805d",
+  "gioca.js": "b5548de3daf32a8a3a053a527deadcf21fd07c98f0a4f2ec425145d0f1f37741",
+  "tv.css": "40b08ae392053b5e8a7ac64398ea0496f2819eb0d3a696f8af60ab24d4f528e8",
+  "tv.html": "a90d24bf8ac654817d0637893c9ed93516066bcc3492c5f7e935f5a8ed39dd94",
+  "tv.js": "64a61373613f7662fe47397fca173834bde54a92122b44c67f82d1259eace70b"
+ },
+ "needs": {
+  "show.php": "0f2df4a2b19f33ce79616efcc840a15a0491f0cb67752442aebfd3097f564ec5",
+  "show-domande.php": "b0d440634e176191099d9e7fc6663e2e62028674df5f55041137661e3394e356"
+ }
+}
