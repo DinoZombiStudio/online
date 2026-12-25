@@ -1,0 +1,15 @@
+{
+ "commit": "6e34496",
+ "files": {
+  "dino-combat-ai.js": "82a6be6aef8a01ca6e5f4f95931a749d2324f97d81a1e50fdcf2053c96257f38",
+  "dino-combat-art.js": "d152e2bc820cfc07d053e62bdd6e6e0724288d31ec485c1113bb1329512a5718",
+  "dino-combat-music.js": "fbb9d9c01bb259971b51d0a3d2ece542b3b71ab8af204c0c824643912fa0e010",
+  "dino-combat-rules.js": "fd6df921612635e1a06a74ee00a7dafeb29984f1a1f26e7ba547bdce91c6967a",
+  "dino-combat.css": "471d9d1c9137a444dbcf10a8ee34ddcfd9a4b8615785f527f74bd92f1be69e00",
+  "dino-combat.html": "a8b1ccd259fdb38611b06ebadd29d38e2b5935e52645629e90985b83cc8fd810",
+  "dino-combat.js": "c5dfad5ca95cb983b66adcc64f8c08685487939c46dc510ab56970d73c5f30f4"
+ },
+ "needs": {
+  "dino-combat-scores.php": "14acdcf70848f37060f508759ee025e791715ba8e2b8c0baa60514d239e59494"
+ }
+}
