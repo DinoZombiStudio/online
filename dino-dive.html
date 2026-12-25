@@ -15,6 +15,7 @@
 <div id="ready">
 <div id="startRow"><button type="button" id="prev" aria-label="Partenza precedente">◀</button><p><b><span id="startName"></span> <i id="startPlus"></i></b><small id="startHint"></small></p><button type="button" id="next" aria-label="Partenza successiva">▶</button></div>
 <button type="button" class="gold" id="jump"><span>Premi per saltare</span><kbd>Barra spaziatrice</kbd></button>
+<button type="button" id="skipWarm" hidden>Niente prova, parto subito</button>
 </div>
 <p id="soon">Poi, in volo, usi questi:</p>
 <div id="stick" role="group" aria-label="Raddrizzati" hidden><span aria-hidden="true">◀</span><i id="knob"></i><span aria-hidden="true">▶</span></div>
@@ -24,18 +25,23 @@
 <div id="screen">
 <article id="home">
 <h1><span>Dino</span>Dive</h1>
-<canvas id="hero" width="180" height="118" aria-hidden="true"></canvas>
+<div id="driver"><div class="stage"><canvas id="hero" width="84" height="112" aria-hidden="true"></canvas></div>
+<div><label class="field">Come ti chiami?<input id="who1" maxlength="16" autocomplete="nickname" placeholder="Nome o soprannome"></label><button type="button" id="toCast"></button></div></div>
+<button type="button" class="gold" id="goCup">Gara: 5 tuffi</button>
+<p class="count" id="cupBest"></p>
+<section><h2>Gara singola</h2><p>Un tuffo solo, dall’altezza che scegli.</p><div class="heights" id="heights"></div></section>
+<section><h2>Con gli amici</h2><p>Vi tuffate tutti insieme, poi guardate i replay di ognuno. Fino a 15 persone.</p><button type="button" id="goParty">Entra nella stanza</button><p class="error" id="partyError" role="alert" hidden></p><button type="button" class="link" id="goScreen">Usa questo come schermo (TV o PC)</button></section>
+<section><h2>Allenamento</h2><p>Quanti tuffi vuoi, senza classifica. I tasti diventano verdi quando è il momento di lasciarli.</p><div class="heights" id="training"></div></section>
+<button type="button" id="goRanks">Classifica</button>
+<button type="button" class="link" id="goHow">Come si gioca</button>
+</article>
+<article id="cast" hidden>
+<h2>Chi si tuffa?</h2><p id="castNote"></p>
 <div id="kinds" role="group" aria-label="Personaggio"></div>
 <div class="pair" id="who" role="group" aria-label="Chi si tuffa"><button type="button">Tuffatore</button><button type="button">Tuffatrice</button></div>
 <p class="tag">Costume</p><div class="dots" id="suits" role="group" aria-label="Colore del costume"></div>
 <p class="tag">Pelle</p><div class="dots" id="skins" role="group" aria-label="Colore della pelle"></div><div class="dots" id="hides" role="group" aria-label="Colore della pelle del dinosauro" hidden></div>
-<label class="field">Come ti chiami?<input id="who1" maxlength="16" autocomplete="nickname" placeholder="Nome o soprannome"><small>Il nome si vede nella classifica di tutti.</small></label>
-<button type="button" class="gold" id="goCup">Gara: 5 tuffi</button>
-<p class="count" id="cupBest"></p>
-<button type="button" id="goRanks">Classifica</button>
-<section><h2>Con gli amici</h2><p>Vi tuffate tutti insieme, poi guardate i replay di ognuno. Fino a 15 persone.</p><button type="button" id="goParty">Entra nella stanza</button><p class="error" id="partyError" role="alert" hidden></p><button type="button" class="link" id="goScreen">Usa questo come schermo (TV o PC)</button></section>
-<section><h2>Allenamento</h2><p>Scegli l’altezza. I tasti diventano verdi quando è il momento di lasciarli.</p><div id="heights"></div></section>
-<button type="button" class="link" id="goHow">Come si gioca</button>
+<button type="button" class="gold" id="castDone"></button>
 </article>
 <article id="ranks" hidden>
 <h2>Classifica</h2><div id="events" role="group" aria-label="Quale classifica"></div>
