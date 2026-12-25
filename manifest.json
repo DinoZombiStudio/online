@@ -1,14 +1,14 @@
 {
- "commit": "51d110d",
+ "commit": "90c4d0a",
  "files": {
-  "dino-volley-ai.js": "ddd1c7b5d7dadcc47803a13b04a9fb0b25e136860cc9f12d83f888273ed14857",
-  "dino-volley-art.js": "32d99ed56ee8be146c0b4c9679202409aaeadad5dbd3328c676b0c3814a44062",
+  "dino-volley-ai.js": "6b6a0664559c6c91308e7a1a970b5850c439f6124bca48c21d5ac3d7eca79092",
+  "dino-volley-art.js": "28a699d02db4bade1c0471b1d52dc331fc9d5d39e947c7112a1695d8d620cc90",
   "dino-volley-music.js": "9c8df08c210efb8e95c42c8270e2fbb9a11f60cf1a6c32fa8e1c22591de17ad8",
   "dino-volley-net.js": "76d524feb66f8a4a83f1bd337d0715cbfa99cf845a65d5b99f525c37c7595193",
-  "dino-volley-rules.js": "4b2895d1b309e7e165e2cb1b396a7b26506c08be12c21e97402947233b5a5d3a",
-  "dino-volley.css": "90a81a6c1b400c8629107ad3b518f8fae3b51912e21f3115931993a18d40169a",
+  "dino-volley-rules.js": "15b148ce30e6fb4c27f9d683443f63c9f51529bb58218ecc5888806fd3153a2f",
+  "dino-volley.css": "ee9958f846ec5ca82bb166f04bebf3c7b7da0147b24e9ff77897fb67cbad1d40",
   "dino-volley.html": "c339a7400c51f7f4e13ce76c4e2a69dda6dc163a41882771e40e12a76d8c597d",
-  "dino-volley.js": "c0a5e706f8e4e15afad9e274261e3213b79139405314802e9eee98efe773e505"
+  "dino-volley.js": "04235c929839707197c8ab101172bb44bfeda594fa98ed71e1ee3316d393f543"
  },
  "needs": {
   "dino-volley.php": "d4421dbcb1f08db621dced90f6417328a87af43d58fd9ce10e7b0d805d47e80c",
