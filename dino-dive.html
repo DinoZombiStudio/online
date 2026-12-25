@@ -30,7 +30,7 @@
 <button type="button" class="gold" id="goCup">Gara: 5 tuffi</button>
 <p class="count" id="cupBest"></p>
 <section><h2>Gara singola</h2><p>Tre tuffi dalla stessa altezza, contro sette avversari.</p><div class="heights" id="heights"></div></section>
-<section><h2>Con gli amici</h2><p>Vi tuffate tutti insieme, poi guardate i replay di ognuno. Fino a 15 persone.</p><button type="button" id="goParty">Entra nella stanza</button><p class="error" id="partyError" role="alert" hidden></p><button type="button" class="link" id="goScreen">Usa questo come schermo (TV o PC)</button></section>
+<section><h2>Con gli amici</h2><p>Vi tuffate tutti insieme, poi guardate i replay di ognuno. Fino a 12 persone, con avversari del computer se volete.</p><button type="button" id="goParty">Entra nella stanza</button><p class="error" id="partyError" role="alert" hidden></p><button type="button" class="link" id="goScreen">Usa questo come schermo (TV o PC)</button></section>
 <section><h2>Allenamento</h2><p>Quanti tuffi vuoi, senza classifica. I tasti diventano verdi quando è il momento di lasciarli.</p><div class="heights" id="training"></div></section>
 <section class="later"><span>In preparazione</span><h2>Campionati di tuffi</h2><p>Più gare di fila, fino alla finale.</p></section>
 <button type="button" id="goRanks">Classifica</button>
@@ -51,6 +51,10 @@
 </article>
 <article id="lobby" hidden>
 <h2 id="lobbyTitle"></h2><ol class="people" id="lobbyList"></ol><p id="lobbyNote" aria-live="polite"></p>
+<p id="planText"></p>
+<section id="plan" hidden><p class="tag">Distanza</p><div id="planWhere" role="group" aria-label="Distanza"></div>
+<p class="tag" id="planCountTag"></p><div id="planCount" role="group" aria-label="Quanti tuffi"></div>
+<p class="tag">Avversari del computer</p><div id="planBots" role="group" aria-label="Avversari del computer"></div></section>
 <button type="button" class="gold" id="lobbyGo">Via!</button>
 <div class="ticket"><div id="qr"></div><div><p>Fai inquadrare il codice a chi manca, o manda il link.</p><button type="button" id="copy">Copia link</button></div></div>
 <label class="check"><input type="checkbox" id="asScreen"><span>Questo dispositivo fa solo da schermo</span></label>
@@ -64,6 +68,7 @@
 <article id="table" hidden>
 <h2 id="tableTitle" aria-live="polite"></h2><div id="podium" hidden></div><ol class="rows" id="tableList"></ol><p id="tableNote"></p>
 <button type="button" class="gold" id="tableAgain">Rifacciamola</button>
+<button type="button" id="tableLobby" hidden>Cambia gara</button>
 <div class="pair" id="tableEnd"><button type="button" id="tableExit">Esci</button><button type="button" id="tableShare">Condividi</button></div>
 </article>
 <article id="how" hidden>
