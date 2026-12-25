@@ -1,12 +1,12 @@
 {
- "commit": "399b6d5",
+ "commit": "3f48c66",
  "files": {
   "dino-dance-art.js": "e7ecf4619bedb03b2d25a8f64586aa27048b9254313d472e44a0b701ab2d0c54",
-  "dino-dance-music.js": "c1c271beffa3f3895a20293f62008652c1d9c64e3bf3ea2bcf24fd7445a673fa",
+  "dino-dance-music.js": "24941bb46ed009c904eeaeeb939fd254dda472d1c7a136ec1193859987e8d23b",
   "dino-dance-net.js": "c1d8369fdd408dc964127f18d4fe34661de39dbfee84cbb228c66060bf8b75b7",
-  "dino-dance.css": "ec590a08fbeecc67abaebc1221d3e8d1d35c4bfad95c46f95947a210b0b342a4",
-  "dino-dance.html": "f55bcdbe7b2a0d520d94f1b15f8cd975aa304252460523e55bf5a068f512ff6a",
-  "dino-dance.js": "d4ace31cbb4aba3b3b40d21c25fd510e07d130978d4a79825475d8e1f30bd147"
+  "dino-dance.css": "140050462a99a371fed3c3661276391c7e199a37655b2cee92fbe5956fc10ce4",
+  "dino-dance.html": "784023755b48c8c95bb27ccb0e8a7b46fda270ea088a21dd08f832795d2b6db9",
+  "dino-dance.js": "dc54179dc8d8188b3c97934e3d28e02a1701269ed44e5f0b5e38f26c107beaf6"
  },
  "needs": {
   "dino-dance.php": "68ecd181214af18441037ad5c74f74c5e46e6ee1f8f2bc73ea6cd8a4907073c2",
