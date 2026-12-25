@@ -1,0 +1,84 @@
+<!doctype html>
+<!--dz-online © 2026 DinoZombi. Tutti i diritti riservati.-->
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dino Volley</title>
+<meta name="claude:search" content="Pallavolo in pixel art tra dinosauri, 2 contro 2 o 3 contro 3: ricezione, alzata, schiacciata, muro, tuffo e super da premere a tempo di musica. Da soli in torneo, in due sulla stessa tastiera o con gli amici da telefoni diversi.">
+<meta name="robots" content="noindex"><meta name="description" content="Pallavolo tra dinosauri, 2 contro 2 o 3 contro 3: corri sotto la palla e premi a tempo.">
+<meta name="author" content="DinoZombi"><meta name="theme-color" content="#17193d">
+<link rel="icon" href="favicon.png" type="image/png"><link rel="stylesheet" href="dino-volley.css"></head>
+<body>
+<main id="game">
+<div id="stage"><canvas id="world"></canvas>
+<div id="hud" hidden><div class="team" id="t0"><span></span><b></b></div><div id="mid"></div><div class="team" id="t1"><b></b><span></span></div></div>
+<div id="heat" aria-hidden="true"></div>
+<div id="shout" aria-live="polite"></div>
+<p id="tip" hidden></p>
+<div id="keys" hidden></div>
+</div>
+<div id="pads" hidden><div id="stick" aria-label="Muoviti"><i></i><b aria-hidden="true"></b></div><div id="acts"></div></div>
+</main>
+<div id="corner">
+<button id="tune" type="button" aria-label="Musica" aria-pressed="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 3h10v11h-5v-4h2V7h-4v9H4v-5h3z" fill="currentColor"/></svg></button>
+<button id="sound" type="button" aria-label="Suoni" aria-pressed="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 7h4l5-4v14l-5-4H2zM13 7h2v6h-2zM16 4h2v12h-2z" fill="currentColor"/></svg></button>
+<button id="pause" type="button" aria-label="Pausa" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 3h4v14H4zM12 3h4v14h-4z" fill="currentColor"/></svg></button>
+</div>
+<div id="screen">
+<article id="home">
+<h1>Dino <span>Volley</span></h1>
+<button type="button" class="main" data-go="cup">Torneo</button>
+<div class="pair"><button type="button" data-go="quick">Partita singola</button><button type="button" id="goFriends">Con gli amici</button><button type="button" data-go="duo" id="goDuo">In due qui</button><button type="button" data-go="train">Allenamento</button><button type="button" id="openRanks">Classifica</button><button type="button" id="openHow">Come si gioca</button></div>
+<button type="button" id="mine"><canvas id="mineArt" width="64" height="52" aria-hidden="true"></canvas><span></span></button>
+<p id="homeNote" role="status"></p>
+</article>
+<article id="setup" hidden>
+<h2 id="setTitle"></h2>
+<div class="seg" id="sizes" role="group" aria-label="Giocatori per squadra"></div>
+<div class="seg" id="sides" role="group" aria-label="Insieme o contro" hidden></div>
+<div class="seg" id="levels" role="group" aria-label="Difficoltà"></div>
+<p id="setText"></p>
+<label class="field" id="who">Il tuo nome<input id="who1" maxlength="16" autocomplete="nickname" placeholder="Nome o soprannome"><small>In classifica nome e punti sono pubblici.</small></label>
+<div class="row"><button type="button" id="setBack">Indietro</button><button type="button" class="main" id="setOk">Gioca</button></div>
+</article>
+<article id="locker" hidden>
+<h2>Scegli il tuo Dino</h2>
+<div id="show"><canvas id="showArt" width="190" height="128" aria-hidden="true"></canvas><div><h3 id="kName"></h3><p id="kSay"></p><dl id="kBars"></dl></div></div>
+<div id="kinds" role="group" aria-label="Dino"></div>
+<div id="colors" role="group" aria-label="Colore"></div>
+<button type="button" class="main" id="lockerOk">Fatto</button>
+</article>
+<article id="how" hidden>
+<canvas id="howArt" width="340" height="190" aria-hidden="true"></canvas>
+<h2 id="howTitle"></h2><p id="howText"></p><div id="howDots" aria-hidden="true"></div>
+<div class="row"><button type="button" id="howBack">Indietro</button><button type="button" class="main" id="howNext">Avanti</button></div>
+</article>
+<article id="end" hidden>
+<canvas id="endArt" width="340" height="140" aria-hidden="true"></canvas>
+<h2 id="endTitle"></h2><p id="endText"></p><div id="ladder"></div><ul id="stats"></ul>
+<button type="button" class="main" id="endMain"></button>
+<div class="pair"><button type="button" id="share">Condividi</button><button type="button" id="endRanks">Classifica</button></div>
+<button type="button" id="endMenu">Torna all’inizio</button>
+</article>
+<article id="lobby" hidden>
+<h2 id="lobbyTitle">Con gli amici</h2><p id="lobbyHint"></p>
+<div id="teams"></div>
+<div id="hostBox"><div class="seg" id="roomSizes" role="group" aria-label="Giocatori per squadra"></div><div class="seg" id="roomLevels" role="group" aria-label="Difficoltà dei giocatori del computer"></div></div>
+<button type="button" class="main" id="kick"></button>
+<p class="error" id="lobbyError" role="alert" hidden></p>
+<div class="ticket"><div id="qr"></div><div><p>Fai inquadrare il codice a chi manca, o manda il link.</p><button type="button" id="copy">Copia link</button></div></div>
+<button type="button" id="exit">Esci dalla sala</button>
+</article>
+<article id="ranks" hidden>
+<h2>Classifica del torneo</h2>
+<div class="seg" id="boards" role="group" aria-label="Tipo di torneo"></div>
+<div class="seg" id="from" role="group" aria-label="Da dove è stato giocato"></div>
+<p id="ranksNote"></p><ol id="ranking"></ol>
+<label class="field" id="sign">Metti il tuo nome per comparire<input id="who2" maxlength="16" autocomplete="nickname" placeholder="Nome o soprannome"></label>
+<button type="button" class="main" id="ranksBack">Indietro</button>
+</article>
+<article id="paused" hidden>
+<h2>Pausa</h2>
+<button type="button" class="main" id="resume">Riprendi</button><button type="button" id="pauseHow">Come si gioca</button><button type="button" id="leave">Esci dalla partita</button>
+</article>
+</div>
+<script src="games-refresh.js" async></script><script src="sarabanda-qr.js"></script><script src="dino-share.js"></script><script src="dino-volley-rules.js"></script><script src="dino-volley-ai.js"></script><script src="dino-volley-art.js"></script><script src="dino-volley-music.js"></script><script src="dino-volley-net.js"></script><script src="dino-volley.js"></script>
+</body></html>
