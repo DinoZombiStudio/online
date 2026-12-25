@@ -1,0 +1,75 @@
+<!doctype html>
+<!--dz-online © 2026 DinoZombi. Tutti i diritti riservati.-->
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dino Dive</title>
+<meta name="claude:search" content="Gioco di tuffi in pixel art, da telefono o da computer. Si salta da 1, 3, 5, 7,5 o 10 metri, si tengono premuti i tasti per raggruppato, carpiato e avvitamento, poi ci si raddrizza per entrare in acqua di testa. Cinque dinosauri danno i voti.">
+<meta name="robots" content="noindex"><meta name="description" content="Salta, gira, avvitati e raddrizzati in tempo: cinque dinosauri giudicano il tuo tuffo.">
+<meta name="author" content="DinoZombi"><meta name="theme-color" content="#0a1430">
+<link rel="icon" href="favicon.png" type="image/png"><link rel="stylesheet" href="dino-dive.css"></head>
+<body>
+<main>
+<canvas id="world"></canvas>
+<div id="play" hidden>
+<div id="info"><b id="where"></b><div id="name" aria-live="polite"></div><div id="diff" hidden><small>Difficoltà</small><b></b></div></div>
+<div id="pop" aria-hidden="true"></div>
+<div id="ready">
+<div id="startRow"><button type="button" id="prev" aria-label="Partenza precedente">◀</button><p><b id="startName"></b><small id="startHint"></small></p><button type="button" id="next" aria-label="Partenza successiva">▶</button></div>
+<button type="button" class="gold" id="jump">Tieni premuto e lascia<kbd>Spazio</kbd></button>
+</div>
+<div id="stick" role="group" aria-label="Raddrizzati" hidden><span aria-hidden="true">◀</span><i id="knob"></i><span aria-hidden="true">▶</span></div>
+<div id="moves" hidden><button type="button" data-move="twist"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4v32M9 15c0-6 22-6 22 0s-22 5-22 11 22 6 22 0" /></svg>Avvitamento<kbd>D</kbd></button><button type="button" data-move="pike"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 33L20 8L33 33"/></svg>Carpiato<kbd>S</kbd></button><button type="button" data-move="tuck"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M30 11a13 13 0 1 0 2 13M20 20a5 5 0 1 1 5 5"/></svg>Raggruppato<kbd>A</kbd></button></div>
+</div>
+<div id="corner"><button id="tune" type="button" aria-label="Musica"></button><button id="sound" type="button" aria-label="Suoni"></button><button id="quit" type="button" aria-label="Torna all’inizio" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16" stroke="currentColor" stroke-width="4"/></svg></button></div>
+<div id="screen">
+<article id="home">
+<h1><span>Dino</span>Dive</h1>
+<canvas id="hero" width="180" height="118" aria-hidden="true"></canvas>
+<div id="kinds" role="group" aria-label="Personaggio"></div>
+<div class="pair" id="who" role="group" aria-label="Chi si tuffa"><button type="button">Tuffatore</button><button type="button">Tuffatrice</button></div>
+<p class="tag">Costume</p><div class="dots" id="suits" role="group" aria-label="Colore del costume"></div>
+<p class="tag">Pelle</p><div class="dots" id="skins" role="group" aria-label="Colore della pelle"></div><div class="dots" id="hides" role="group" aria-label="Colore della pelle del dinosauro" hidden></div>
+<label class="field">Come ti chiami?<input id="who1" maxlength="16" autocomplete="nickname" placeholder="Nome o soprannome"><small>Il nome si vede nella classifica di tutti.</small></label>
+<button type="button" class="gold" id="goCup">Gara: 5 tuffi</button>
+<p class="count" id="cupBest"></p>
+<button type="button" id="goRanks">Classifica</button>
+<section><h2>Con gli amici</h2><p>Vi tuffate tutti insieme, poi guardate i replay di ognuno. Fino a 15 persone.</p><button type="button" id="goParty">Entra nella stanza</button><p class="error" id="partyError" role="alert" hidden></p><button type="button" class="link" id="goScreen">Usa questo come schermo (TV o PC)</button></section>
+<section><h2>Allenamento</h2><p>Scegli l’altezza. I tasti diventano verdi quando è il momento di lasciarli.</p><div id="heights"></div></section>
+<button type="button" class="link" id="goHow">Come si gioca</button>
+</article>
+<article id="ranks" hidden>
+<h2>Classifica</h2><div id="events" role="group" aria-label="Quale classifica"></div>
+<p id="ranksNote"></p><ol class="rows" id="ranking"></ol>
+<button type="button" class="gold" id="ranksBack">Indietro</button>
+</article>
+<article id="lobby" hidden>
+<h2 id="lobbyTitle"></h2><ol class="people" id="lobbyList"></ol><p id="lobbyNote" aria-live="polite"></p>
+<button type="button" class="gold" id="lobbyGo">Via!</button>
+<div class="ticket"><div id="qr"></div><div><p>Fai inquadrare il codice a chi manca, o manda il link.</p><button type="button" id="copy">Copia link</button></div></div>
+<label class="check"><input type="checkbox" id="asScreen"><span>Questo dispositivo fa solo da schermo</span></label>
+<button type="button" class="link" id="lobbyExit">Esci dalla stanza</button>
+</article>
+<article id="waiting" hidden><h2 id="waitTitle"></h2><p>Quando finiscono tutti partono i replay.</p><ol class="people" id="waitList"></ol><p id="waitTime"></p></article>
+<article id="table" hidden>
+<h2 id="tableTitle" aria-live="polite"></h2><div id="podium" hidden></div><ol class="rows" id="tableList"></ol><p id="tableNote"></p>
+<button type="button" class="gold" id="tableAgain">Rifacciamola</button>
+<div class="pair" id="tableEnd"><button type="button" id="tableExit">Esci</button><button type="button" id="tableShare">Condividi</button></div>
+</article>
+<article id="how" hidden>
+<h2 id="howTitle"></h2><canvas id="howArt" width="150" height="120" aria-hidden="true"></canvas><p id="howText"></p>
+<div class="pair"><button type="button" id="howBack">Indietro</button><button type="button" class="gold" id="howNext"></button></div>
+</article>
+</div>
+<section id="result" hidden aria-live="polite">
+<h2 id="verdict"></h2><p id="diveName"></p>
+<div id="judges"></div>
+<div id="sum"><canvas id="shot" width="112" height="112" aria-hidden="true"></canvas><p id="entry"></p><p id="points"><b></b><small></small></p></div>
+<p id="total" hidden></p>
+<div id="tip" hidden><img id="tipDino" alt=""><p id="tipText"></p></div>
+<p id="place" hidden></p>
+<form id="sign" hidden><input id="who2" maxlength="16" autocomplete="nickname" aria-label="Il tuo nome" placeholder="Il tuo nome per la classifica"><button>Salva</button></form>
+<div class="pair small"><button type="button" id="toRanks">Classifica</button><button type="button" id="share">Condividi</button></div>
+<div class="pair"><button type="button" id="other"></button><button type="button" class="gold" id="again"></button></div>
+</section>
+</main>
+<script src="games-refresh.js" async></script><script src="dino-race-art.js"></script><script src="dino-dive-body.js"></script><script src="dino-dive-music.js"></script><script src="dino-share.js"></script><script src="sarabanda-qr.js"></script><script src="dino-dive.js"></script><script src="dino-dive-party.js"></script>
+</body></html>
