@@ -1,12 +1,12 @@
 {
- "commit": "359cf32",
+ "commit": "64ab369",
  "files": {
   "dino-race-art.js": "4533d6ed3fda0d322b13b1001f702bf4e95a1fe1414d43c8398c5c5de4ca7b90",
   "dino-race-music.js": "597c49e00778f896d525fb795682bd890845deec742d737dee1377fb6fb66d8f",
   "dino-race-net.js": "fc4ee635fd7c2fe77ace49cb10042e303db8a9371cc5aa43e9c4736b850194da",
-  "dino-race.css": "8115416a0e791295c5c4586ab17722cb596f743acb2e47ce65801554bd43b251",
-  "dino-race.html": "0bae8337180c570237f7a24d528f0b45b9ac7358851e711fd7eee21c50a519eb",
-  "dino-race.js": "1865545404bb39a37e84d8296bc1f6e387213f0bb6f70b40b46f61dc46690d58"
+  "dino-race.css": "a642b19ebac9b84896aa58d1d01c8888edd873d60c38fc8afe4379939b9c4652",
+  "dino-race.html": "71afe5c586a9bde2ccf5f0488b5e2cb68dd8f2392260de9b96a48019d17f9e1c",
+  "dino-race.js": "9b144bf72edc90ce1898a1f90f85e463495a132f5eed2aa9edbbc23c1914e38e"
  },
  "needs": {
   "dino-race.php": "ce61fe179ffae735b7ef63cc5d5a6c2763c4a46a06ff9def4bf908be48216f52",
