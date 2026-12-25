@@ -1,0 +1,87 @@
+<!doctype html>
+<!--dz-online © 2026 DinoZombi. Tutti i diritti riservati.-->
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dino Athletic</title>
+<meta name="claude:search" content="Gioco di atletica in pixel art con i Dino: 100, 200, 400 metri e ostacoli si corrono alternando due pulsanti, sinistro e destro. Partenza allo sparo, falsa partenza, inciampo, quattro campionati dai Nazionali alle Dinoliadi, coppa finale e classifica dei record.">
+<meta name="robots" content="noindex"><meta name="description" content="Alterna sinistra e destra più veloce che puoi e vinci le gare di corsa dei Dino.">
+<meta name="author" content="DinoZombi"><meta name="theme-color" content="#2a1b3d">
+<link rel="icon" href="favicon.png" type="image/png"><link rel="stylesheet" href="dino-athletic.css"></head>
+<body>
+<main>
+<canvas id="world"></canvas>
+<div id="hud" hidden>
+<div id="info"><div><small>Posto</small><b id="place"></b></div><div><small id="stage"></small><b id="clock">0,00</b></div></div>
+<div id="line" aria-hidden="true"></div>
+<div id="big" aria-live="assertive"></div><div id="tip" aria-live="polite"></div>
+</div>
+<div id="pads" hidden>
+<button type="button" class="pad" id="padJ" hidden>Salta</button>
+<button type="button" class="pad" id="padL" aria-label="Piede sinistro"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M27 6L11 20L27 34" fill="none" stroke="currentColor" stroke-width="7"/></svg><span>Sinistra</span></button>
+<button type="button" class="pad" id="padR" aria-label="Piede destro"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M13 6L29 20L13 34" fill="none" stroke="currentColor" stroke-width="7"/></svg><span>Destra</span></button>
+</div>
+<div id="corner">
+<button id="tune" type="button" aria-label="Musica"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 3h10v11h-5v-4h2V7h-4v9H4v-5h3z" fill="currentColor"/></svg></button>
+<button id="sound" type="button" aria-label="Tutti i suoni"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 7h4l5-4v14l-5-4H2zM13 7h2v6h-2zM16 4h2v12h-2z" fill="currentColor"/></svg></button>
+<button id="quit" type="button" aria-label="Esci dalla gara" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16" stroke="currentColor" stroke-width="4"/></svg></button>
+</div>
+<div id="screen">
+<article id="home">
+<h1><span>Dino</span>Athletic</h1>
+<div class="stage"><canvas id="hero" width="80" height="66" aria-hidden="true"></canvas></div>
+<div id="kinds" role="group" aria-label="Dino"></div>
+<div id="paints" role="group" aria-label="Colore"></div>
+<label class="field">Come ti chiami?<input id="name" maxlength="16" autocomplete="nickname" placeholder="Nome o soprannome"><small>Nome e tempi si vedono nella classifica pubblica.</small></label>
+<div class="tabs" id="events" role="group" aria-label="Gara"></div>
+<div id="cups" role="group" aria-label="Campionato"></div>
+<p class="under" id="cupNote"></p>
+<button type="button" class="main" id="goHeats"></button>
+<section id="friends"><h2>Con gli amici</h2><p id="friendsNote">Ognuno dal suo telefono, fino a 15. Una gara sola o tutto il campionato.</p>
+<button type="button" class="main" id="goFriends" disabled>Entra nella sala</button><p class="error" id="homeError" role="alert" hidden></p></section>
+<button type="button" id="goRecord">Batti il tuo record</button>
+<p class="under" id="best"></p>
+<button type="button" id="goRanks">Classifica dei record</button>
+<button type="button" id="goHow">Come si gioca</button>
+</article>
+<article id="end" hidden>
+<h2 id="endTitle"></h2><p id="endText"></p>
+<canvas id="podium" width="200" height="104" hidden aria-hidden="true"></canvas>
+<div id="endTime"><b></b><span></span></div>
+<ol id="results"></ol>
+<h2 id="totalsTitle" class="small" hidden></h2><ol id="totals" hidden></ol>
+<div id="stats"></div>
+<button type="button" class="main" id="next"></button>
+<button type="button" class="share">Condividi</button>
+<button type="button" class="link" id="toHome">Torna all’inizio</button>
+</article>
+<article id="how" hidden>
+<h2 id="howTitle"></h2>
+<ol id="howRows"></ol>
+<div id="howDots" aria-hidden="true"></div>
+<div class="pair"><button type="button" id="howBack">Indietro</button><button type="button" class="main" id="howNext"></button></div>
+<button type="button" class="link" id="howSkip">Salta la spiegazione</button>
+</article>
+<article id="lobby" hidden>
+<h2 id="whoFirst"></h2><p id="whoHint"></p>
+<ol id="players"></ol>
+<div id="hostBox"><div class="tabs" id="roomEvents" role="group" aria-label="Gara"></div><p class="under" id="eventNote"></p>
+<label class="check"><input type="checkbox" id="fill" checked><span>Riempi con Dino guidati dal gioco</span></label></div>
+<button type="button" class="main" id="ready"></button>
+<p class="error" id="lobbyError" role="alert" hidden></p><p id="lobbyNote" aria-live="polite"></p>
+<div class="ticket"><div id="qr"></div><div><p>Fai inquadrare il codice a chi manca, o manda il link.</p><button type="button" id="copy">Copia link</button></div></div>
+<p class="under" id="pointsNote"></p>
+<button type="button" class="link" id="zero">Azzera i punti</button>
+<button type="button" class="link" id="exit">Esci dalla sala</button>
+</article>
+<article id="ranks" hidden>
+<h2 id="ranksTitle"></h2>
+<div class="tabs" id="rankEvents" role="group" aria-label="Gara"></div>
+<div class="tabs"><button type="button" id="tabMine">I miei</button><button type="button" id="tabAll">Tutti</button></div>
+<p id="ranksNote"></p>
+<ol id="ranking"></ol>
+<button type="button" class="link" id="ranksHome">Torna all’inizio</button>
+</article>
+</div>
+<div id="party" hidden><h2 id="partyTitle"></h2><p id="partyTime"></p><button type="button" class="share">Condividi</button><button type="button" class="main" id="partyNext">Vedi i risultati</button></div>
+</main>
+<script src="games-refresh.js" async></script><script src="dino-race-music.js"></script><script src="sarabanda-qr.js"></script><script src="dino-share.js"></script><script src="dino-athletic-net.js"></script><script src="dino-athletic-art.js"></script><script src="dino-athletic.js"></script>
+</body></html>
