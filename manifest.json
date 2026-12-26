@@ -1,13 +1,13 @@
 {
- "commit": "3386010",
+ "commit": "9c1c8eb",
  "files": {
   "dino-dive-body.js": "02f5d3694a91539ebdad705787c5c0eee58b2cf1e86cc6b0dfdf51c6a39a7cfd",
   "dino-dive-music.js": "c1a60a8c6e50331dfc1185fe682ef602d85a89f62e2cfde2615b2958f38a0425",
-  "dino-dive-party.js": "73c828e518e5b664adca9bd83828e01786b5a7a6649f16cbe9b78edc9a50a8a9",
-  "dino-dive-rivals.js": "c03953f530c8fad23bf87437de8526f42ea5c80aaf5235312510222631e05f9c",
-  "dino-dive.css": "f41ea1b4cd436c284a81b11331be7f9c5d401f752a2bdc90cb6f89977b919dd0",
-  "dino-dive.html": "71e9fb2930d6dd05090dfcd63c84b3507be3b7ae95618b587083d7fc61312646",
-  "dino-dive.js": "5a79862b1309d93a506ed723b4e95eef6e63d8b48762459d7089beb33270f04c",
+  "dino-dive-party.js": "e68fe0fac935cce008d1fd1c1f4c2e0bd2cba91ca878318dadcdb20cf90e7d1a",
+  "dino-dive-rivals.js": "fa2f98ddc30c35051845586e96d3867f85e4bf27a67f6960acf428e142192f1b",
+  "dino-dive.css": "6b02c10dfdd05f724da40213b43ff10d9891a138c150ea05726fb88e29e3f786",
+  "dino-dive.html": "4298ea98bce6fd611ad5ab1ef7932f7216309b595ea982daaa96fabae2755b62",
+  "dino-dive.js": "d0e8709fee5c33afce0e01f00103ab0e8af96e081c89cc4ff852ac94e01c3a13",
   "dino-share.js": "8bd3c24dd5fda57f37dd6c546245ef890736765b39f5824a03087e8744d89f5c"
  },
  "needs": {

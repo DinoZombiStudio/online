@@ -27,9 +27,9 @@
 <h1><span>Dino</span>Dive</h1>
 <div id="driver"><div class="stage"><canvas id="hero" width="84" height="112" aria-hidden="true"></canvas></div>
 <div><label class="field">Come ti chiami?<input id="who1" maxlength="16" autocomplete="nickname" placeholder="Nome o soprannome"></label><button type="button" id="toCast"></button></div></div>
-<button type="button" class="gold" id="goCup">Gara: 5 tuffi</button>
+<button type="button" class="gold" id="goCup">Gara completa</button>
 <p class="count" id="cupBest"></p>
-<section><h2>Gara singola</h2><p>Tre tuffi dalla stessa altezza, contro sette avversari.</p><div class="heights" id="heights"></div></section>
+<section><h2>Gara singola</h2><p>3 o 5 tuffi dalla stessa altezza, contro sette avversari.</p><div class="heights" id="heights"></div></section>
 <section><h2>Con gli amici</h2><p>Vi tuffate tutti insieme, poi guardate i replay di ognuno. Fino a 12 persone, con avversari del computer se volete.</p><button type="button" id="goParty">Entra nella stanza</button><p class="error" id="partyError" role="alert" hidden></p><button type="button" class="link" id="goScreen">Usa questo come schermo (TV o PC)</button></section>
 <section><h2>Allenamento</h2><p>Quanti tuffi vuoi, senza classifica. I tasti diventano verdi quando è il momento di lasciarli.</p><div class="heights" id="training"></div></section>
 <section class="later"><span>In preparazione</span><h2>Campionati di tuffi</h2><p>Più gare di fila, fino alla finale.</p></section>
@@ -62,6 +62,7 @@
 </article>
 <article id="waiting" hidden><h2 id="waitTitle"></h2><p>Quando finiscono tutti partono i replay.</p><ol class="people" id="waitList"></ol><p id="waitTime"></p></article>
 <article id="level" hidden>
+<h2>Quanti tuffi?</h2><div class="pair" id="counts" role="group" aria-label="Quanti tuffi"></div><p id="countNote"></p>
 <h2>Quanto forti gli avversari?</h2><div id="levels" role="group" aria-label="Difficoltà"></div>
 <button type="button" class="link" id="levelBack">Indietro</button>
 </article>
