@@ -36,7 +36,8 @@
 <p class="under" id="cupNote"></p>
 <button type="button" class="main" id="goHeats" disabled></button>
 <button type="button" id="goAlien" hidden></button>
-<section id="friends"><h2>Con gli amici</h2><p id="friendsNote">Ognuno dal suo telefono, fino a 15. Una gara sola o tutto il campionato.</p>
+<section class="box"><h2>Modalità campionato</h2><p id="seasonNote"></p><button type="button" class="main" id="goSeason" disabled></button></section>
+<section id="friends" class="box"><h2>Con gli amici</h2><p id="friendsNote">Ognuno dal suo telefono, fino a 15. Una gara sola o tutto il campionato.</p>
 <button type="button" class="main" id="goFriends" disabled>Entra nella sala</button><p class="error" id="homeError" role="alert" hidden></p></section>
 <button type="button" id="goRecord" disabled>Batti il tuo record</button>
 <p class="under" id="best"></p>
@@ -61,6 +62,13 @@
 <button type="button" class="main" id="next"></button>
 <button type="button" class="share">Condividi</button>
 <button type="button" class="link" id="toHome">Torna all’inizio</button>
+</article>
+<article id="season" hidden>
+<h2 id="seasonTitle"></h2><p id="seasonText"></p>
+<ol id="program"></ol>
+<div id="medals"></div>
+<button type="button" class="main" id="seasonNext"></button>
+<button type="button" class="link" id="seasonHome">Torna all’inizio</button>
 </article>
 <article id="how" hidden>
 <h2 id="howTitle"></h2>
