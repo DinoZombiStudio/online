@@ -39,6 +39,7 @@
 <div class="links"><button type="button" class="link" data-ranks="0">Classifica</button><button type="button" class="link" data-how="0">Come si gioca</button></div></section>
 <section class="mode" data-mode="1"><div class="poster"><img alt="" id="poster1"><h2>Circuito</h2><p class="count"><b id="n1"></b> <span id="r1"></span></p></div><p>Tre giri senza ostacoli: contano solo scia e sorpassi.</p>
 <div class="pair"><button type="button" class="gold" data-join="1">Con gli amici</button><button type="button" data-solo="1">Da solo</button></div>
+<button type="button" id="goCup">Campionato: 5 circuiti</button>
 <div class="links"><button type="button" class="link" data-ranks="1">Classifica</button><button type="button" class="link" data-how="1">Come si gioca</button></div></section>
 <section class="mode" data-mode="2"><div class="poster"><img alt="" id="poster2"><h2>Chi va più lontano</h2></div><p>Da solo, due vite, una strada che non finisce mai.</p><p class="count" id="best"></p>
 <button type="button" class="gold" data-solo="2">Corri</button>
@@ -59,6 +60,18 @@
 <h2>Avversari</h2>
 <div id="levels"></div>
 <button type="button" class="link" id="levelBack">Torna all’inizio</button>
+</article>
+<article id="cup" hidden>
+<small id="cupLevel"></small>
+<h2 id="cupTitle"></h2>
+<img id="cupPodium" alt="" hidden>
+<p id="cupNote"></p>
+<ol id="cupTracks"></ol>
+<button type="button" class="gold" id="cupGo"></button>
+<ol id="cupTable" class="ranking" hidden></ol>
+<button type="button" id="cupShare" hidden>Condividi</button>
+<button type="button" class="link" id="cupBack">Torna all’inizio</button>
+<button type="button" class="link" id="cupDrop" hidden></button>
 </article>
 <article id="how" hidden>
 <small id="howTrack"></small>
