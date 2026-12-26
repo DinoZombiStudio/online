@@ -29,10 +29,10 @@
 <div><label class="field">Come ti chiami?<input id="who1" maxlength="16" autocomplete="nickname" placeholder="Nome o soprannome"></label><button type="button" id="toCast"></button></div></div>
 <button type="button" class="gold" id="goCup">Gara completa</button>
 <p class="count" id="cupBest"></p>
+<section><h2>Modalità campionato</h2><p>Dai Nazionali alle Dinoliadi, su una o più altezze: vai avanti dove ti qualifichi.</p><button type="button" id="goChamp">Campionato</button></section>
 <section><h2>Gara singola</h2><p>3 o 5 tuffi dalla stessa altezza, contro sette avversari.</p><div class="heights" id="heights"></div></section>
 <section><h2>Con gli amici</h2><p>Vi tuffate tutti insieme, poi guardate i replay di ognuno. Fino a 12 persone, con avversari del computer se volete.</p><button type="button" id="goParty">Entra nella stanza</button><p class="error" id="partyError" role="alert" hidden></p><button type="button" class="link" id="goScreen">Usa questo come schermo (TV o PC)</button></section>
 <section><h2>Allenamento</h2><p>Quanti tuffi vuoi, senza classifica. I tasti diventano verdi quando è il momento di lasciarli.</p><div class="heights" id="training"></div></section>
-<section class="later"><span>In preparazione</span><h2>Campionati di tuffi</h2><p>Più gare di fila, fino alla finale.</p></section>
 <button type="button" id="goRanks">Classifica</button>
 <button type="button" class="link" id="goHow">Come si gioca</button>
 </article>
@@ -61,6 +61,11 @@
 <button type="button" class="link" id="lobbyExit">Esci dalla stanza</button>
 </article>
 <article id="waiting" hidden><h2 id="waitTitle"></h2><p>Quando finiscono tutti partono i replay.</p><ol class="people" id="waitList"></ol><p id="waitTime"></p></article>
+<article id="champ" hidden>
+<h2 id="champTitle"></h2><p id="champNote"></p><ol class="rows" id="champList"></ol><p id="champMedals" aria-label="Medagliere"></p>
+<button type="button" class="gold" id="champGo"></button><p id="champSkip"></p><button type="button" id="champShare">Condividi</button>
+<div class="pair links"><button type="button" class="link" id="champExit">Esci</button><button type="button" class="link" id="champNew">Ricomincia</button></div>
+</article>
 <article id="level" hidden>
 <h2>Quanti tuffi?</h2><div class="pair" id="counts" role="group" aria-label="Quanti tuffi"></div><p id="countNote"></p>
 <h2>Quanto forti gli avversari?</h2><div id="levels" role="group" aria-label="Difficoltà"></div>
@@ -89,5 +94,5 @@
 <div class="pair"><button type="button" id="other"></button><button type="button" class="gold" id="again"></button></div>
 </section>
 </main>
-<script src="games-refresh.js" async></script><script src="dino-race-art.js"></script><script src="dino-dive-body.js"></script><script src="dino-dive-music.js"></script><script src="dino-share.js"></script><script src="sarabanda-qr.js"></script><script src="dino-dive.js"></script><script src="dino-dive-party.js"></script><script src="dino-dive-rivals.js"></script>
+<script src="games-refresh.js" async></script><script src="dino-race-art.js"></script><script src="dino-dive-body.js"></script><script src="dino-dive-music.js"></script><script src="dino-share.js"></script><script src="sarabanda-qr.js"></script><script src="dino-dive.js"></script><script src="dino-dive-party.js"></script><script src="dino-dive-rivals.js"></script><script src="dino-dive-champ.js"></script>
 </body></html>
