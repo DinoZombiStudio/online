@@ -1,0 +1,17 @@
+{
+ "commit": "9bb9111",
+ "files": {
+  "dino-winter-art.js": "e7fe8b6aa8a841ef5cc3afea72a61ae20e79a5eb3568ce60b2f5090347e7b6ba",
+  "dino-winter-games.js": "67d8d80c9d6b9e1a24bd11aa3fab3807e71956a7036afa1da24637e41f7eaf7b",
+  "dino-winter-music.js": "8835df60071a2ae57d2ddf313a265d4dbc5e700e350540fc7e584e3e2b362c85",
+  "dino-winter-net.js": "d8979e449044d5a18356768a88907f8c377639a40cf229209fe35a24c41aac4b",
+  "dino-winter-piste.js": "f69db6377c171d549e63f6d3e95e8ecd0ce87f985687698a9cbd06087971f9d6",
+  "dino-winter.css": "724e4e0b7a9d25c0f7129140883b85e79f80ea2d1c2f68306e00540bff48c8f0",
+  "dino-winter.html": "3bb0ef0cf6a2b48d567c826bc59fa50522976fc7e89a8ab9682881c6d986557b",
+  "dino-winter.js": "ede7b97f1bbee735dc7bc7a6f49caa903eb268ae81ecebf3ac8550d8fa4858e5"
+ },
+ "needs": {
+  "dino-winter.php": "62e58407e3cdd28cdf6eef893333675f70807b4338e3f0ac8d8a865be04d57fb",
+  "dino-winter-scores.php": "13d5a767a0e2484e51be8c4f7333d78406cdb1f384c8f2315d0ef2b031a2d784"
+ }
+}
