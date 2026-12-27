@@ -1,12 +1,12 @@
 {
- "commit": "fef1085",
+ "commit": "7caf522",
  "files": {
   "gioca.css": "95e4f463e09664efc2b83a02d0eb12ab3e73ff778a942bccde4fe403bfbaf746",
-  "gioca.html": "371db52c1a8b6f0f60631cfe3320f5c4ceea8a415b13a8f899cfc4eff96cf92c",
-  "gioca.js": "83dc3b73310001b8767291fcdcc312ef118ec62f19daf415ab57740fd0cb9760",
+  "gioca.html": "ad2f26e921d7bfd67d62496225544aec93ecfeb24400ad993335dbbd0594a1bc",
+  "gioca.js": "9b04d41bc75e8f630df8a03baa054aaa88e9898c09fa86e8a1a92a88f9b52a5c",
   "tv.css": "0569e0f74ee73025df42dc1718b820ff68bc8f397b16e5c3743df12113537ba6",
-  "tv.html": "bc222742741ee43aeb6238286e2c0cab763184c6ac38bbc56388f0aa8cd1f987",
-  "tv.js": "7dd2a56dd2bb7ab2e3218ce39cf2b139de3192afc31d9cce7fcdbb03039368c3"
+  "tv.html": "f54de96ed9f5679afec4ce00c7ecac3ee60aad2bcdeb79b420e28b99f70222db",
+  "tv.js": "8eddc6a60bd038817fbe2987c2d0c7b863a49d147c83845b3c7d20250023d93f"
  },
  "needs": {
   "show.php": "542e75ba73bf3dbd45b1242e23118fcc8ea6749b3a1a379a6053a56d1655ad53",
