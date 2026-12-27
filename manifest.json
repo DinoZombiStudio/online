@@ -1,17 +1,17 @@
 {
- "commit": "6e2d5e2",
+ "commit": "6f143ad",
  "files": {
-  "dino-golf-art.js": "ba5ab11e7a811e203b2743abbe138903706a88d251e742a30d0a6a8d64f02375",
+  "dino-golf-art.js": "5dc38affb3b6efa1ce6e437d27b9ed16ed1769ec84d51e4bf953a578d8b3971d",
   "dino-golf-course.js": "2f11dd256f6792f34c44c855b90161fc12b7ca0a04301956be537082e24e5a4a",
   "dino-golf-music.js": "63c646e8b9bf67abd48abf758b67ffec40e0cb6136034e638da62a9729a87e13",
   "dino-golf-net.js": "16cad11fbd4600c6352a4cb208a1f77508fbe84c92495d0d8824a15cd26cf9af",
-  "dino-golf-view.js": "d97b5cc6b2a1a17c6be7cda9f2b4916d9461a057b0e32c4f9a5c1b9ee9bafc60",
-  "dino-golf.css": "63b5da826a836d18b88b370c8d1a9e1417d06a56ac8767793182d6c1215c3b16",
-  "dino-golf.html": "1c829ea83fbde0ba13cff7b6991446fb7bf132af306b7d85d3f207fa2251af5b",
-  "dino-golf.js": "ee05ee3be5fef33adcf38e0166f5307586496aa13bcf6e1c086f42fa62a94480"
+  "dino-golf-view.js": "4da1fd6eb72785512f0ccc14727bfcf6bd3a6b19e590f53f499831414b4b5fbf",
+  "dino-golf.css": "896379e7b87857844d13382716a91b86675a6dfe30a646596474d5b1772869f4",
+  "dino-golf.html": "ddcd9a1d5da0ba893fa442514ea91319a54d9b587c012c45d70d23f4db31648c",
+  "dino-golf.js": "d13432d3bbf237e5ad22603f5a07be9ef84b62f707d21c3c9e75b0851412c982"
  },
  "needs": {
-  "dino-golf.php": "1faed7aa2e71bd64c393163ae8b5c609273ca92d820f6a879b013381e3bf19d3",
-  "dino-golf-scores.php": "f4305375a5be5e3d0d3872f519c6b66e32f597d043482b636fa1fd806de3ee70"
+  "dino-golf.php": "8eea357bfaa2c86c89f05e7647a5cdbd1d519cda9df9ffa4c03c8f66464b5cf4",
+  "dino-golf-scores.php": "0760e6e3c7ede180dcd1889ff120a0112e7eb165f1098db9355ba776413f8f61"
  }
 }
