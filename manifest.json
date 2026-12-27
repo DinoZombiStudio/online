@@ -1,10 +1,10 @@
 {
- "commit": "9da9b7d",
+ "commit": "cec5114",
  "files": {
   "dino-athletic-art.js": "41973430bab6e5e55cdb88634f78c29a553f244cb91cef33cb27dcc092a5c983",
   "dino-athletic-net.js": "664c9ee063c47cdb914d1eb8eb256d39c9ffa1a51cb385bccbca11cc53050067",
   "dino-athletic.css": "a9f17a59e007716edb105a2acc34e458d870aef11c11a241950bfd2ca4c578b0",
-  "dino-athletic.html": "fac0c67fd81f415782f06957240deeede469bc118063fee7ca1c56e15c8ce322",
+  "dino-athletic.html": "1b669ca293dc3de909bb280822e5f861c796b6c997a4567ac726cc3213745a80",
   "dino-athletic.js": "e038a82f78eeccbcf241a222ff10863a4463c2ec384f0babb30b97f525781abf"
  },
  "needs": {
