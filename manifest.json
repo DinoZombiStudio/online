@@ -1,0 +1,16 @@
+{
+ "commit": "1580e20",
+ "files": {
+  "dino-swimming-art.js": "20e21da6334017102c76c204c3111536c273f221afb24070977b01cf6eefa01b",
+  "dino-swimming-games.js": "8bb4499b5d6c2a798c30485b537fc3a0485ff3ed6c173af24d1ee5913a0d63b5",
+  "dino-swimming-music.js": "79b7ed75ca6b21c320c2af60678cbb91fd3ec359a74122887cf0dc24ca326da1",
+  "dino-swimming-net.js": "50e1d242f920ddbd3de135d14f2c5a297824523486734c0f2bbbf40f02366e10",
+  "dino-swimming.css": "14c261efe523f90a447fc5cbf447c498060c23f62424f6970a2f7c577e4c952b",
+  "dino-swimming.html": "a98749fd2c34acc37ce4e664c68c483586807996d505641ab7820f8323758a1e",
+  "dino-swimming.js": "14426ced91aaafd5ad9915036a6267a4dac63bdec1ed7bda6ecf83541adbc7e1"
+ },
+ "needs": {
+  "dino-swimming.php": "14b6abbab7c6253341364ea2d7e9a44315558a1f8307aa0d01d95a9465f01607",
+  "dino-swimming-scores.php": "1423d967f00358f31d20acfec5f0f38186e5cf4252d4c63132a423f6aca934a6"
+ }
+}
