@@ -1,16 +1,16 @@
 {
- "commit": "cec5114",
+ "commit": "7e63058",
  "files": {
-  "dino-party-art.js": "d01d6ebbace457d33161a2286b93133b8a2bf56a12617f6eff20d65a66148763",
+  "dino-party-art.js": "dedccfc09b74a26501574f563fb9d43408c5241b42c453ac8bbdd5274a28478b",
   "dino-party-games.js": "29572d0923187eaa38f4b2fb91c3657298731063c1c0a0149b6fc9bf28c2ee5a",
   "dino-party-music.js": "97a7c0d8fb9440cc9dcfac60aa05a8f5b88631b244f7b3c9dcb51bd708146fd2",
   "dino-party-net.js": "c6dcde61eb145d7240c2659dfd2d91f402d8d3eddd490788a2f0c6c3c92074fc",
   "dino-party.css": "629d08c030994520537d4c7bb21a9ae1c21e37d0f21e55d14aab45a57048feec",
-  "dino-party.html": "f6b96590afe28fd80116c209ae7ea1a811b9d94fc3b2327852d5ba616c1cd3c2",
-  "dino-party.js": "8bba1fdcdd75ced7b4fc3dd4d5470f9147964badffa823a52a9b56bc0ae7233a"
+  "dino-party.html": "6390f69f05465a968fe6542e8f6791a3f4c4b7d462bc563b6f76c6555983209c",
+  "dino-party.js": "4808a910f5a789b90bf5d6ac8013e38e04eb55b4ebb51c126765d4dcb739fe66"
  },
  "needs": {
-  "dino-party.php": "3c5cf9840f524266666b6cde6e0ff7315e246165c538971c3a8da5970d85ec64",
-  "dino-party-scores.php": "db98eaa7965aa141f7456cecdb2555b21ac50a2d9e277151971bf5b152260078"
+  "dino-party.php": "c666d8bf5e21ced7bbbf1f2a8547823406538590756f21c77d5910dcf0d3cdb0",
+  "dino-party-scores.php": "ae688832e9948ce7db52ece8ddba9ba319abdfbb835f330526ca91eea9d99d53"
  }
 }
