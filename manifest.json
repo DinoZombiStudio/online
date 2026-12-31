@@ -1,16 +1,16 @@
 {
- "commit": "7e63058",
+ "commit": "7830d27",
  "files": {
   "dino-sport-art.js": "2e14a722db27da1192dba6695bf48f6aa09bb2d21e764e1c038b8cae0ba9d263",
   "dino-sport-games.js": "4fe6d4461165c333da8300cda66f6a058fd33cf9e7c834b3a4b1d98984080c5c",
   "dino-sport-music.js": "572976d98c6ff4eeefb869a9407823cd895d9ca2e10db386d01ee6a06e0f0281",
-  "dino-sport-net.js": "507ee966752ccbed05b8973c761c2d8b7d791ba4aa5b0d709e3ad4d644ae302b",
+  "dino-sport-net.js": "94746298f03d5ea951b6e94f161d5b1577c3d27a5626ed15a9595ec27aca89d7",
   "dino-sport.css": "7ef0c33c8cfedf57ea1992493380e9667c07cfd7515d7ee83a1500a130e9e8c2",
-  "dino-sport.html": "626f61c42ef41970e7cf6667f184ce32af03c9060ae9681df32ede035dac0066",
-  "dino-sport.js": "e4d46c7c2a24b092a335273506514ddcdfb96cdb2861c02d4095d9c06aeb70b9"
+  "dino-sport.html": "8232fcc70b907f75cecd36c79dbf8fdd7d85c5060bbdf15d56cd368ad2c656fa",
+  "dino-sport.js": "f55d704c7a95272290d139154484a4391523a1869a15af196f5681879a3fbca2"
  },
  "needs": {
-  "dino-sport.php": "b503e802530c2d49ae3308241e2023de6b841fdff211d0f5e349384d24710d57",
+  "dino-sport.php": "9741f6ee442ea366d6cb6c95812df5ae34e968316b6f20dab1b8256a981a53f7",
   "dino-sport-scores.php": "d17894da473d1c261efc641b32907ff38a3a74025a14282d1d3f9fed45eaf755"
  }
 }
