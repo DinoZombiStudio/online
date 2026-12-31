@@ -1,12 +1,12 @@
 {
- "commit": "7830d27",
+ "commit": "614c53b",
  "files": {
-  "dino-flash-art.js": "bd3500826b5dbf0dbb005f698e4b91509dd3bc774dab8c7454b1e7c5f3ac407a",
+  "dino-flash-art.js": "9a4342bdb7477baa8978816a769248797616c3302ecb5bdfccec6003e85e9726",
   "dino-flash-cards.js": "46f19d593a5b3400027b780c14b23a65b519449ccfa4e2f85fa21b6bc7415ff5",
   "dino-flash-music.js": "1df82c54ee4a7a7f7687c0fa72e164697f24e827b11ed269387452898c867664",
   "dino-flash-net.js": "b2b3966eb8b25720b143329226eda4fa417efd1cab1ebf4fe09822df5aa3bdaf",
   "dino-flash.css": "d496de668fe4a1cade0d6680ee126d5957c3367c347b3189ead59fe62a796d3e",
-  "dino-flash.html": "8f52087e62a8aeca52758459d3d80f83cc3f0af008c5e6f340beed40c056f351",
+  "dino-flash.html": "9f79cc997724612e5e930da0b1d9d68d3ebac6860434ac3b4a49d4d7c62a756b",
   "dino-flash.js": "38f4dfafefaecd26b16d06d1083cd9d5203e7776978f9b1bdd869a851df9fb1a"
  },
  "needs": {
