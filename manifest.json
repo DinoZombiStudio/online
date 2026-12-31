@@ -1,0 +1,13 @@
+{
+ "commit": "7830d27",
+ "files": {
+  "dino-different-disegni.js": "f26ec67cc6cd3b427d13bdf0a1ecd32b50a1ed2026ede8dff406712ef316fffb",
+  "dino-different-scene.js": "0188b679e0f1d29d96bf24af702c9663294be516b3dd621f40a5d54fc8203f26",
+  "dino-different.css": "91953de11fb743d3209c0d710c18622c31df4ee0583d7631f399d8a4e84f19f3",
+  "dino-different.html": "2f7fbf963726b40f85334512462a1230fd3fa7d0ac4a00432016d993c57228ec",
+  "dino-different.js": "2ef5e2fb7006cf9db01f96c9aa0a6cdf4d712e58f31c1ada534bf9a267e876fe"
+ },
+ "needs": {
+  "dino-different-scores.php": "a43fe988ee5ff9bfbd8828d0f90026ab319b49d21927b014179fae08ddee6258"
+ }
+}
