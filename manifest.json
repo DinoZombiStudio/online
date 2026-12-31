@@ -1,13 +1,13 @@
 {
- "commit": "7830d27",
+ "commit": "3fad19d",
  "files": {
   "dino-brain-art.js": "ecc67b560cb9d231042b51d449af3ae31b70f3816b13eae83195c3c5dfa08de3",
   "dino-brain-games.js": "cd34fab6eec2753f9d61d2c3b01a0624da39aad68e6bac64aae72dc2d9997b3b",
   "dino-brain-music.js": "1f9a65d427dfcdf140e38b31b6a49684e584ef5d3229b6cfb6cdaa26dac723c9",
   "dino-brain-net.js": "e991362a8ef566ec286e93bf679aa24f2c981032ffa65db30df3b4bea822de48",
   "dino-brain.css": "a31aded80c159bde64545a4fa8b999f24d1f5980b4f0e0585b90991978caa42c",
-  "dino-brain.html": "2d207850fdc6e7cf4a27a617e27f9ab0d80affe8cf6e3646dc396fd3865446e5",
-  "dino-brain.js": "ef8fb825e6a398711022289f629bc8f3c5302d1896e068a8a0d8d1c8fa83eec9"
+  "dino-brain.html": "a41bed8888ae9b1e0875d60060c203ef5ab8e238c2be35f57d29f71b41828dd0",
+  "dino-brain.js": "4f112b3d11ba0d61197fb057b82e95a5df60a9d9e628814fcccd9725b73f0913"
  },
  "needs": {
   "dino-brain.php": "5cc67789639891c07a19cdad6395575bb4145c8d1d621abc737fe66ba85d3e11",
