@@ -1,5 +1,5 @@
 {
- "commit": "3fad19d",
+ "commit": "cd4496e",
  "files": {
   "dino-golf-art.js": "6709334185bbdaaacb0e6a0fa63fcc27df9948ee457e580153c4f43cf8ac2221",
   "dino-golf-course.js": "2f11dd256f6792f34c44c855b90161fc12b7ca0a04301956be537082e24e5a4a",
@@ -7,7 +7,7 @@
   "dino-golf-net.js": "3bb0452daae649e0015a7bb88f2e68f473b73e361ef787913c016a8dfbe8cad3",
   "dino-golf-view.js": "4da1fd6eb72785512f0ccc14727bfcf6bd3a6b19e590f53f499831414b4b5fbf",
   "dino-golf.css": "896379e7b87857844d13382716a91b86675a6dfe30a646596474d5b1772869f4",
-  "dino-golf.html": "4c2c38f4ff39ce00ec5092aae467a4f41a190611c87e2b16c207afb18a577d13",
+  "dino-golf.html": "252656dcbdca9e71c780c1f71455ec5f6ffd11918c7e8d234be80a5bdf00f286",
   "dino-golf.js": "d1e782baf23f06a53c65b9b53417c38cc6bf5981ae9d509fad0e68d20261b3c4"
  },
  "needs": {
